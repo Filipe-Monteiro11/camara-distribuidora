@@ -109,7 +109,7 @@ app.use((error, req, res, next) => {
   });
 });
 
-const servidor = app.listen(PORT, () => {
+const servidor = app.listen(PORT, "127.0.0.1", () => {
   console.log(`Servidor rodando na porta ${PORT}`);
 });
 
